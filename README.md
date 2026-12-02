@@ -8,7 +8,7 @@
 </p>
 
 <p>
-  <sub>Cali, Colombia &nbsp;·&nbsp; 5+ Years Experience &nbsp;·&nbsp; Remote (EN / ES)</sub>
+  <sub>Cali, Colombia &nbsp;·&nbsp; ~4 Years Experience &nbsp;·&nbsp; Remote (EN / ES)</sub>
 </p>
 
 <!-- Replace PORTFOLIO URL once your custom domain (e.g. https://ricardocamayo.dev) is connected -->
@@ -35,7 +35,7 @@
 
 I architect and ship **end-to-end digital products** at the intersection of **Full-Stack Web**, **Applied AI**, and **Real-Time Interactive 3D (XR)**.
 
-Trained initially in low-level **C and Linux systems** (Holberton School) and forged across **5+ years of multiplayer VR/AR and backend engineering** (Kruger Corp, NiMEX, DreamWeavers), I bring real-time systems discipline—strict latency budgets, state synchronization, and clean modular architecture—to modern **SaaS platforms and autonomous AI workflows**.
+Trained initially in low-level **C and Linux systems** (Holberton School) and forged across **~4 years of multiplayer VR/AR and backend engineering** (Kruger Corp, NiMEX, DreamWeavers), I bring real-time systems discipline—strict latency budgets, state synchronization, and clean modular architecture—to modern **SaaS platforms and autonomous AI workflows**.
 
 ---
 
