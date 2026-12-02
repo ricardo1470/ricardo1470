@@ -8,10 +8,10 @@
 </p>
 
 <p>
-  <sub>Cali, Colombia &nbsp;·&nbsp; 4+ Years Experience &nbsp;·&nbsp; Remote (EN / ES)</sub>
+  <sub>Cali, Colombia &nbsp;·&nbsp; 5+ Years Experience &nbsp;·&nbsp; Remote (EN / ES)</sub>
 </p>
 
-<!-- Sustituye la URL de PORTFOLIO cuando conectes tu dominio propio (ej. https://ricardocamayo.dev) -->
+<!-- Replace PORTFOLIO URL once your custom domain (e.g. https://ricardocamayo.dev) is connected -->
 <p>
   <a href="https://portfolio-nu-blush-75.vercel.app">
     <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0D9488?style=flat-square&labelColor=0F172A" alt="Portfolio" />
