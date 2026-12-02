@@ -19,7 +19,7 @@
   <a href="https://fashion-class.com">
     <img src="https://img.shields.io/badge/FLAGSHIP_SAAS-FASHIONCLASS.COM-0D9488?style=flat-square&labelColor=0F172A" alt="FashionClass" />
   </a>
-  <a href="https://www.linkedin.com/in/ricardo-alfonso-camayo/">
+  <a href="https://www.linkedin.com/in/ricardocamayo/">
     <img src="https://img.shields.io/badge/LINKEDIN-RICARDO_CAMAYO-334155?style=flat-square&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ricardo.alfonso.camayo@gmail.com">
